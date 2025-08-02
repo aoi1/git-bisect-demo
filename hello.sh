@@ -2,3 +2,4 @@
 echo "Hello! "
 echo "Thank you!"
 echo "おはよう!"
+nonexistent_command
